@@ -1,7 +1,7 @@
 #include<stdio.h>;
 #include<time.h>
 
-extern void compute(int arr[][1000], int rows, int cols);
+extern void compute(int* arr, float* far, int rows, int cols);
 int rows, cols;
 int num = 12;
 static int arr[3000][3000];
@@ -20,13 +20,13 @@ int main() {
             num++;
         }
     }
-	startC = time(NULL);
+    clock_t startC = clock();
     for (int i = 0; i < rows; i++) {
         for (int j = 0; j < cols; j++) {
             farr[i][j] = arr[i][j] / 255.0;
         }
     }
-    endC = time(NULL);
+    clock_t endC = clock();
     for (int i = 0; i < rows; i++) {
         for (int j = 0; j < cols; j++) {
             printf("%.2f ", farr[i][j]);
@@ -34,12 +34,13 @@ int main() {
         printf("\n");
     }
 
-	startA = time(NULL);
-    compute(arr, rows, cols);
-	endA = time(NULL);
+    clock_t startA = clock();
+    compute(&arr[0][0], &farr[0][0], rows, cols);
+    clock_t endA = clock();
 
 
-	printf("C execution time: %.20f seconds\n", difftime(endC,startC));
+	printf("C execution time: %.20f seconds\n", (double)(endC - startC) / CLOCKS_PER_SEC);
+    printf("Assembly execution time: %.20f seconds\n", (double)(endA - startA) / CLOCKS_PER_SEC);
 
     return 0;
 }
