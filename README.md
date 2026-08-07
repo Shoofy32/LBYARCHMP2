@@ -1,3 +1,9 @@
+# Disclaimer  
+This program was built and tested in Visual Studio 2022, upon our own testing newer versions such as Visual Studio 2026 may require you to reconfigure your build tools. If that is the case then follow the succeeding instructions:  
+1. In the Solution Explorer right click the solution and select "Retarget Solution"  
+2. A screen will popup that will prompt you to upgrade the platform toolset, it is labeled "Upgrade to Platform Toolset (v145), MSVC Build Tools for x64/x86 (Latest)"
+3. Tick the box with the solution's name "LBYARCHMP2" then click apply on the top right.
+
 # Introduction  
 A grayscale image is internally represented as a 2 dimensional array. Size is defined by the number of pixels in a row (width), and number of pixels in a column (height). Each cell represents the pixel value. Pixel values in grayscale are represented as white, black, and shades of gray using different numerical data type representation depending on the library used.   
 Some Libraries represent using 8 bit unsigned integer. 0 for black, 255 for white, 64 light gray, 191 dark gray, and all other gray values in between.  
