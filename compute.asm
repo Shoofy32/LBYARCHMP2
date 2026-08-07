@@ -7,14 +7,11 @@ section .text
 default rel
 bits 64
 
-global compute
+global imgCvtGrayInttoFloat
 
-ROWSKIP equ 3000
+ROWSKIP equ 1000
 
-; void compute(int* arr, float* farr, int rows, int cols, int stride)
-; RCX = arr, RDX = farr, R8d = rows, R9d = cols
-
-compute:
+imgCvtGrayInttoFloat:
 
 	; Save non-volatile registers data to be recalled later 
 	PUSH rsi
