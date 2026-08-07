@@ -17,11 +17,11 @@ Where f is the float based pixel value and i is the integer based pixel value
 Implement a program that converts the grayscale image representation from int based to float based using C and x86 assembly language. Implement the function imgCvtGrayInttoFloat().
 
 # Program Demo  
-(Youtube Link)[https://youtu.be/vD4WoZE-w7o]
+[Youtube Link](https://youtu.be/vD4WoZE-w7o])
 
 # Example of program output
 The program prints two different arrays each loop. One array is computed using C and the other is with Assembly, this is to verify that Assembly's implementation of the function is correct as we are using C as the baseline expected output.  
-!(Correctness Check)[MP2SS/CorrectnessCheck.png]
+![Correctness Check](MP2SS/CorrectnessCheck.png)
 
 # Program Analysis  
 For the analysis portion the program was executed 3 times with 3 differing row and column values:  
@@ -33,10 +33,10 @@ Our initial hypothesis going into this is that Assembly will always have the fas
 
 ## Key findings  
 For the 1st run of the program average execution time for both C and Assembly implementations were essentially the same at 0.003 seconds. This is most likely due to the task being computationally simple or light that no real difference could be measured.  
-!(10x10)[MP2SS/10x10.png]  
+![10x10](MP2SS/10x10.png)  
 For the 2nd run of the program Assembly is just marginally faster than C only by 0.001 seconds, with the amount of computations basically being multiplied hundredfold, a clear difference, however minute, was measured.  
-!(100x100)[MP2SS/100x100.png]  
+![100x100](MP2SS/100x100.png)  
 For the 3rd run of the program we can clearly see Assembly taking the lead in terms of execution time, a sizable difference of over 0.1 seconds was measured. We can even see on the 30th loop Assembly executed over a half second faster than C.  
-!(1000x1000)[MP2SS/1000x1000.png]  
+![1000x1000](MP2SS/1000x1000.png)  
 ## Conclusion
 Our brief analysis confirmed our original hypothesis that Assembly computes faster than C although this performance difference between the two languages is only really noticeable when doing extremely heavy computations.
