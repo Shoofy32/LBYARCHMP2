@@ -1,6 +1,6 @@
 # LBYARCH MP 2  
 Members:  
-Stefan Domingo S25A
+Stefan Domingo S25A  
 Martin Gamilla S25E
 # Disclaimer  
 This program was built and tested in Visual Studio 2022, upon our own testing newer versions such as Visual Studio 2026 may require you to reconfigure your build tools. If that is the case then follow the succeeding instructions:  
